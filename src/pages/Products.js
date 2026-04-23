@@ -2,8 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import axios from 'axios';
 import { allProducts as productsList } from '../data/products';
-
-const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000';
+import API_URL from '../config/api';
 
 const productImageMap = {
   'Cardamom (Green)': '/Product Images/Cardamom Green 090831.png',
